@@ -1,1 +1,59 @@
+{
+  "faqs": [
+    {
+      "question": "How can I get a student enrollment certificate (proof of student status)?",
+      "answer": "You can request an enrollment certificate online through the Student Portal under the 'Requests' tab or in person at your Study Department (Dean's Office). Processing takes up to 2 business days."
+    },
+    {
+      "question": "How do I connect to the campus Wi-Fi?",
+      "answer": "Eduroam and Uni-Guest networks are available across all campus buildings. To log in to Eduroam, use your university credentials (format: id@university.edu) and your Student Portal password."
+    },
+    {
+      "question": "How do I apply for or replace a lost student ID card / campus pass?",
+      "answer": "If you lose your student ID or pass, submit a replacement application at the Pass Office (Main Building, 1st floor, Room 104) along with one 3x4 cm photo. Reissuing takes up to 3 business days."
+    },
+    {
+      "question": "Where can I check my class schedule?",
+      "answer": "Your up-to-date timetable is available in the official University Mobile App, on the website under 'Students -> Schedule', and on digital boards near building entrances."
+    },
+    {
+      "question": "How do I register at the university library and borrow textbooks?",
+      "answer": "Library registration takes place at the Main Library (Building B, 2nd floor) upon presenting your student ID card. Access to the e-library is activated automatically with your university email."
+    },
+    {
+      "question": "Who should I contact regarding dormitory housing and accommodation?",
+      "answer": "Dormitory room allocation and relocation are handled by the Student Campus & Housing Committee (Building C, Room 210, Mon–Fri from 09:00 to 17:00)."
+    },
+    {
+      "question": "What are the tuition payment deadlines and where do I send the receipt?",
+      "answer": "Tuition fees must be paid by September 1 for the Fall semester and by February 1 for the Spring semester. You do not need to upload a receipt; payments reflect in your Student Portal within 3 business days."
+    }
+  ],
+  "study_departments": [
+    {
+      "faculty": "Faculty of Information Technology and Engineering",
+      "office": "Main Building, 3rd floor, Room 305",
+      "hours": "Mon–Fri: 09:00 – 17:00 (Lunch: 13:00 – 14:00)",
+      "email": "it-dean@university.edu"
+    },
+    {
+      "faculty": "Faculty of Economics, Business and Law",
+      "office": "Building B, 4th floor, Room 412",
+      "hours": "Mon–Fri: 09:00 – 17:00 (Lunch: 13:00 – 14:00)",
+      "email": "econ-dean@university.edu"
+    },
+    {
+      "faculty": "Faculty of Humanities and Education",
+      "office": "Building A, 2nd floor, Room 208",
+      "hours": "Mon–Fri: 09:00 – 16:30",
+      "email": "hum-dean@university.edu"
+    },
+    {
+      "faculty": "International Student Office",
+      "office": "Main Building, 1st floor, Room 115",
+      "hours": "Mon–Fri: 09:00 – 17:00",
+      "email": "international@university.edu"
+    }
+  ]
+}
 
