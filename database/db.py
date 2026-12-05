@@ -4,7 +4,6 @@ from config.settings import DB_PATH
 
 
 async def init_db():
-    """Создание таблиц при запуске бота."""
     async with aiosqlite.connect(DB_PATH) as db:
         await db.execute("""
             CREATE TABLE IF NOT EXISTS users (
@@ -25,7 +24,6 @@ async def init_db():
 
 
 async def register_user(user_id: int, username: str | None):
-    """Добавляет пользователя в БД, если его еще нет."""
     async with aiosqlite.connect(DB_PATH) as db:
         await db.execute(
             "INSERT OR IGNORE INTO users (user_id, username, request_count) VALUES (?, ?, 0)",
@@ -35,7 +33,6 @@ async def register_user(user_id: int, username: str | None):
 
 
 async def increment_request_count(user_id: int, username: str | None) -> int:
-    """Увеличивает счетчик запросов на 1 и возвращает актуальное число запросов."""
     async with aiosqlite.connect(DB_PATH) as db:
         await db.execute(
             "INSERT OR IGNORE INTO users (user_id, username, request_count) VALUES (?, ?, 0)",
@@ -55,7 +52,6 @@ async def increment_request_count(user_id: int, username: str | None) -> int:
 
 
 async def add_rating(user_id: int, rating: int):
-    """Сохраняет оценку работы бота в отдельную таблицу ratings."""
     current_date = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     async with aiosqlite.connect(DB_PATH) as db:
         await db.execute(
@@ -63,4 +59,3 @@ async def add_rating(user_id: int, rating: int):
             (user_id, rating, current_date)
         )
         await db.commit()
-
