@@ -1,1 +1,29 @@
+---
 
+**`.gitignore`**
+```gitignore
+# Environments & Secrets
+.env
+.venv/
+venv/
+env/
+
+# Python cache & build files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# SQLite Database
+*.db
+*.sqlite
+*.sqlite3
+data/uniguide.db
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
